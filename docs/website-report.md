@@ -29,6 +29,21 @@ No independent legal approval is claimed.
 
 **Publication blockers: none.** One check to make before upload: confirm "registered in England and Wales" on the company's Companies House page. Companies House could not be reached from here.
 
+## Duskfold legal pages (D-185, 3 December 2026)
+
+The Duskfold Privacy Policy, Terms of Use and support help are ready in `src/duskfold-legal/` (`privacy.html`, `terms.html`, `support.html`), marked `data-copy="proposed"` for the founder's approval. They are **held back**: while `legal_pages_published` is `false` in `src/site-config.json`, `/privacy`, `/terms` and `/support` keep their approved "will be published before Duskfold is available" text, so the website can be published now unchanged.
+
+- `/privacy` gains a "The Duskfold app" section (anchor `#duskfold-app`); the website and email notice is unchanged.
+- `/terms` becomes the Duskfold Terms of Use; `/support` gains the Duskfold help, with the urgent-help text and the existing inbox notice.
+- Until `available_on_app_store` is `true`, each starts with "Duskfold is coming soon to the App Store … This describes how Duskfold will work when it is available."
+
+**To publish them** (before the App Store submission; Apple needs the Privacy Policy address in App Store Connect):
+
+1. Approve the copy: in the three files, change `data-copy="proposed"` to `data-copy="approved"`.
+2. In `src/site-config.json`, set `"legal_pages_published": true`.
+3. Run `python3 tools/build.py` and `python3 tools/check.py --release` (it refuses unapproved copy).
+4. Upload the changed files in `site/` (`privacy/`, `terms/`, `support/`, `sitemap.xml`) to the `www` folder as in §6 step 3.
+
 ## 1. Done in this package
 
 - **Copy:** your copy is used exactly on Home, About and the Duskfold page, and in the Contact and Our Products lines.

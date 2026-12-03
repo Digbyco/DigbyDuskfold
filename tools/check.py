@@ -21,7 +21,7 @@ from urllib.parse import urlparse
 SITE = Path(__file__).resolve().parent.parent / 'site'
 LIMIT_MB = 100
 # External links people may follow (never loaded by the page itself).
-ALLOWED_EXTERNAL_LINKS = {'ico.org.uk'}
+ALLOWED_EXTERNAL_LINKS = {'ico.org.uk', 'reportaproblem.apple.com'}  # D-185: Apple refunds (Duskfold terms and support)
 
 
 class Page(HTMLParser):

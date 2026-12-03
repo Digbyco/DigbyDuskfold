@@ -55,6 +55,20 @@ def store_cta() -> str:
     )
 
 
+LEGAL = SRC / 'duskfold-legal'
+COMING_SOON_LEGAL = (
+    '<p class="notice">Duskfold is coming soon to the App Store and is not yet available to download. '
+    'This describes how Duskfold will work when it is available.</p>'
+)
+
+
+def duskfold_legal(name: str, interim: str) -> str:
+    """D-185: the Duskfold legal text, or the interim line until legal_pages_published is true."""
+    if not CONFIG['duskfold'].get('legal_pages_published'):
+        return interim
+    return (LEGAL / f'{name}.html').read_text()
+
+
 def front_matter(text: str) -> tuple[dict[str, str], str]:
     m = re.match(r'\s*<!--(.*?)-->\s*', text, re.S)
     if not m:
@@ -87,12 +101,25 @@ def render(layout: str, meta: dict[str, str], body: str) -> str:
         'seal_ivory': SEAL_IVORY,
         'founder_figure': f'<div class="portrait-alt">{SEAL_IVORY}</div>',
         'today': date.today().strftime('%-d %B %Y'),
+        'duskfold_privacy': duskfold_legal(
+            'privacy',
+            '<h2>Duskfold</h2>\n<p data-copy="approved">The Duskfold privacy policy will be published on this page before Duskfold is available. Duskfold is not yet available to download.</p>',
+        ),
+        'duskfold_terms': duskfold_legal(
+            'terms',
+            '<p class="lead" data-copy="approved">Duskfold’s Terms of Use will be published here before Duskfold is available.</p>\n<p>Duskfold is not yet available to download. For the terms of using this website and our company information, see <a href="/legal/">Legal information</a>.</p>',
+        ),
+        'duskfold_support': duskfold_legal(
+            'support',
+            '<p data-copy="approved">Duskfold is coming soon to the App Store and is not yet available to download. Full help for Duskfold, including subscriptions and your data, will be published here before it is available. Please don’t include anything you have written in the app when you email us.</p>',
+        ),
+        'dk_legal_notice': '' if CONFIG['duskfold'].get('available_on_app_store') else COMING_SOON_LEGAL,
     }
     for key in NAV_KEYS:
         values[f'nav_{key}'] = ' aria-current="page"' if meta.get('nav') == key else ''
     out = layout
-    # Two passes: page bodies may use the same placeholders as the layout.
-    for _ in range(2):
+    # Three passes: page bodies, and the Duskfold legal texts in them, may use the same placeholders.
+    for _ in range(3):
         out = re.sub(r'\{\{(\w+)\}\}', lambda m: values.get(m.group(1), m.group(0)), out)
     if meta.get('noindex') == 'yes':
         out = out.replace('<meta name="viewport"', '<meta name="robots" content="noindex" />\n    <meta name="viewport"', 1)

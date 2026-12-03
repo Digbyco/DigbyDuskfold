@@ -2,6 +2,8 @@
   "duskfold": {
     "available_on_app_store": false,
     "app_store_url": "",
-    "_notes": "At Duskfold's launch: set available_on_app_store to true, paste the public App Store listing URL (https://apps.apple.com/gb/app/...), and add Apple's official 'Download on the App Store' badge (black, from Apple's Marketing Resources) as src/brand/app-store-badge.svg. Every App Store spot on the site then shows the badge, linking to the listing. The build refuses a missing URL or badge."
+    "_notes": "At Duskfold's launch: set available_on_app_store to true, paste the public App Store listing URL (https://apps.apple.com/gb/app/...), and add Apple's official 'Download on the App Store' badge (black, from Apple's Marketing Resources) as src/brand/app-store-badge.svg. Every App Store spot on the site then shows the badge, linking to the listing. The build refuses a missing URL or badge.",
+    "legal_pages_published": false,
+    "_legal_notes": "D-185: the Duskfold Privacy Policy, Terms of Use and support help live in src/duskfold-legal/. While legal_pages_published is false, /privacy, /terms and /support keep their 'will be published before Duskfold is available' text. To publish: approve the copy (change data-copy=\"proposed\" to \"approved\" in the three files), set legal_pages_published to true, rebuild and run tools/check.py --release."
   }
 }
