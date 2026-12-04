@@ -3,7 +3,7 @@
   {{dk_legal_notice}}
   <p>
     This part explains how Digby House Ltd handles personal information when you use Duskfold, our
-    iPhone app. Version 2026-12-d186, dated 4 December 2026.
+    iPhone app. Version 2026-12-d188, dated 4 December 2026.
   </p>
 
   <h3>The short version</h3>
@@ -15,8 +15,13 @@
       We don’t store it.
     </li>
     <li>
-      Duskfold has no sign-in. We don’t ask for your name, email address or phone number, and we
-      don’t use advertising, analytics or crash reporting.
+      Duskfold has no sign-in. We don’t ask for your name or phone number, and we don’t use
+      advertising, analytics or crash reporting.
+    </li>
+    <li>
+      Before you subscribe, we ask for one email address. We use it only for emails about your
+      subscription contract, never as a sign-in and never for marketing. It is kept apart from
+      anything you write.
     </li>
   </ul>
 
@@ -43,7 +48,7 @@
 
   <h3>What our server holds</h3>
   <ul>
-    <li>an account identifier created when you first open the app (no name, email or password);</li>
+    <li>an account identifier created when you first open the app (no name or password);</li>
     <li>
       your subscription status: Apple’s transaction identifier, the product, when your subscription
       month (or free trial) starts and ends, and whether it is active or in its free trial;
@@ -63,9 +68,50 @@
     </li>
     <li>how many AI requests were made from your account each day;</li>
     <li>short-lived records that stop a safety check being reused;</li>
-    <li>a record that an account was deleted.</li>
+    <li>a record that an account was deleted;</li>
+    <li>
+      your subscription email address, the date it was confirmed, and the version of the
+      subscription terms we sent to it;
+    </li>
+    <li>
+      your subscription contract record: Apple’s original transaction identifier, when the
+      subscription and any free trial started and end, the dates and amounts of payments, and when it
+      was cancelled, refunded or ended;
+    </li>
+    <li>
+      a record of each subscription email we send (its type, when it was due and sent, and whether
+      it was delivered), and of any refund we handle, so that a payment is never refunded twice.
+    </li>
   </ul>
-  <p>None of these contain anything you have written.</p>
+  <p>
+    None of these contain anything you have written. Your subscription email address is never sent
+    to our AI provider and is not linked to your journal, which stays on your iPhone.
+  </p>
+
+  <h3>Your subscription email</h3>
+  <ul>
+    <li>
+      <strong>What it is for:</strong> to send you, before you subscribe, the subscription terms to
+      keep, with a 6-digit code to confirm the address; and then emails about your subscription
+      contract only: confirming it, a reminder before your free trial ends, reminders before
+      payments at least every 6 months, your cooling-off rights, and confirming when it ends. We may
+      also use it to answer you if you write to us about your subscription.
+    </li>
+    <li>
+      <strong>What it is not for:</strong> it is not a sign-in, we never send marketing or
+      newsletters to it, and there is nothing to opt in to. The emails are plain text, with no
+      tracking of opens or links.
+    </li>
+    <li>
+      <strong>What the emails contain:</strong> dates, amounts, how to cancel and your rights. They
+      never contain anything you have written in Duskfold.
+    </li>
+    <li>
+      <strong>If you delete your data:</strong> your journal and account are deleted, but while your
+      subscription continues we keep the email address and contract record, because we still owe you
+      the notices above. You can change the address in Membership.
+    </li>
+  </ul>
 
   <h3>AI processing</h3>
   <p>
@@ -95,7 +141,13 @@
   </p>
   <p>
     Reflections are generated automatically. Nobody at Duskfold reads what you write or what the AI
-    writes for you.
+    writes for you. If a request is flagged for possible misuse, authorised OpenAI staff may review
+    it within that 30-day period, under OpenAI’s data processing addendum.
+  </p>
+  <p>
+    If you write about other people, such as family, friends or colleagues, what you write about
+    them is handled in exactly the same way: kept on your iPhone, sent only for the AI step that
+    needs it, and not stored by us.
   </p>
 
   <h3>Automated safety check, and its limits</h3>
@@ -129,6 +181,13 @@
       affect what happened before.
     </li>
     <li>
+      <strong>To send the subscription emails and keep the contract record</strong> (your
+      subscription email and the records of the emails sent and refunds handled): performing our
+      contract with you and complying with consumer law on subscription contracts. Your
+      subscription email is required to subscribe, because the law expects us to send you these
+      notices.
+    </li>
+    <li>
       <strong>To keep the service secure, prevent misuse and keep AI costs within a fair-use limit</strong>
       (daily request counts, cost amounts and safety-check records): our legitimate interests in
       running a safe, sustainable service.
@@ -155,6 +214,12 @@
       receives your account identifier and Apple’s purchase events, never your journal.
     </li>
     <li>
+      <strong>Postmark</strong> (ActiveCampaign Postmark LLC, United States): sends the
+      subscription emails. It receives your subscription email address and the email itself, never
+      your journal, under Postmark’s data processing addendum. It keeps sent messages for 45 days,
+      and keeps a list of addresses that cannot receive email so that we stop sending to them.
+    </li>
+    <li>
       <strong>Apple</strong> sells the subscription and handles payment, refunds and cancellation as
       a separate controller, under its own privacy policy. We don’t receive your payment details.
     </li>
@@ -164,7 +229,7 @@
   <h3>International transfers</h3>
   <ul>
     <li>
-      Information sent to OpenAI and RevenueCat goes to the United States. Each transfer is covered by
+      Information sent to OpenAI, RevenueCat and Postmark goes to the United States. Each transfer is covered by
       the European Commission’s standard contractual clauses with the UK International Data Transfer
       Addendum, included in that company’s data processing agreement with us.
     </li>
@@ -184,10 +249,22 @@
       month they belong to began. They belong to the Apple subscription, so they are kept for that
       period even if the account is deleted, to stop a new account resetting the allowance.
     </li>
+    <li>
+      <strong>Your subscription email:</strong> while your subscription continues, then 30 days
+      after it ends. If an email to you could not be delivered or was missed, we keep it for up to
+      12 months after the subscription ends, because your cooling-off rights can last that long.
+      Codes for confirming an address expire after 15 minutes.
+    </li>
+    <li>
+      <strong>Your subscription contract record, the records of emails sent and refunds:</strong>
+      12 months after the subscription ends, to deal with questions, refunds and complaints about
+      it.
+    </li>
     <li><strong>Daily request counts:</strong> 7 days.</li>
     <li><strong>Safety-check records:</strong> until they expire, within 3 hours.</li>
     <li><strong>Deletion records:</strong> 7 days after the deletion is completed.</li>
     <li><strong>At OpenAI:</strong> up to 30 days, as above.</li>
+    <li><strong>At Postmark:</strong> 45 days for sent messages, as above.</li>
     <li>
       <strong>At RevenueCat:</strong> your account identifier and purchase events are kept while
       Duskfold uses RevenueCat. If you delete your data and want these deleted too, email us.

@@ -31,6 +31,8 @@ No independent legal approval is claimed.
 
 ## Duskfold legal pages (D-185, 3 December 2026)
 
+**D-188 (4 December 2026):** amended to version `2026-12-d188` and still held back: Terms §6 (minimum payment, cancelling by email, cooling-off, refunds with Apple first and a Digby House backstop, the subscription email); Privacy Policy (the subscription email, contract records, Postmark, retention, OpenAI abuse review, writing about other people); support page (UK-wide urgent help, refunds and cooling-off, the subscription email). **Publication order (D-188 A22):** approve, then publish with the coming-soon notice kept before external TestFlight testing and App Store submission, check every URL, submit, and remove the notice when Duskfold is available.
+
 The Duskfold Privacy Policy, Terms of Use and support help are ready in `src/duskfold-legal/` (`privacy.html`, `terms.html`, `support.html`), marked `data-copy="proposed"` for the founder's approval. They are **held back**: while `legal_pages_published` is `false` in `src/site-config.json`, `/privacy`, `/terms` and `/support` keep their approved "will be published before Duskfold is available" text, so the website can be published now unchanged.
 
 - `/privacy` gains a "The Duskfold app" section (anchor `#duskfold-app`); the website and email notice is unchanged.
