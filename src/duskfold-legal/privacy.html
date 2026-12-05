@@ -3,16 +3,19 @@
   {{dk_legal_notice}}
   <p>
     This part explains how Digby House Ltd handles personal information when you use Duskfold, our
-    iPhone app. Version 2026-12-d188, dated 4 December 2026.
+    iPhone app. Version 2026-12-d189, dated 5 December 2026.
   </p>
 
   <h3>The short version</h3>
   <ul>
-    <li>Your journal is stored only on your iPhone. We don’t keep a copy of it and we can’t read it.</li>
+    <li>
+      Your journal is stored only on your iPhone, not on our server. We don’t keep a copy of it.
+    </li>
     <li>
       If you agree, the writing an AI step needs is sent through our server to our AI provider,
       OpenAI, to check it for safety concerns, organise your thoughts and write your reflections.
-      We don’t store it.
+      Our server passes it on and returns the result without storing it or writing it to its logs.
+      OpenAI keeps it for a limited time, explained below.
     </li>
     <li>
       Duskfold has no sign-in. We don’t ask for your name or phone number, and we don’t use
@@ -80,7 +83,13 @@
     </li>
     <li>
       a record of each subscription email we send (its type, when it was due and sent, and whether
-      it was delivered), and of any refund we handle, so that a payment is never refunded twice.
+      it was delivered), and of any refund we handle, so that we don’t pay the same refund twice
+      (Apple decides its own refunds separately);
+    </li>
+    <li>
+      a coded record showing that Duskfold’s free trial has been used with your subscription email
+      address. It is made from the address with a secret key, so it does not show the address
+      itself, but it is still personal information: we can check an address against it.
     </li>
   </ul>
   <p>
@@ -94,8 +103,12 @@
       <strong>What it is for:</strong> to send you, before you subscribe, the subscription terms to
       keep, with a 6-digit code to confirm the address; and then emails about your subscription
       contract only: confirming it, a reminder before your free trial ends, reminders before
-      payments at least every 6 months, your cooling-off rights, and confirming when it ends. We may
-      also use it to answer you if you write to us about your subscription.
+      payments at least every 6 months, your cooling-off rights, confirming that we received a
+      request to cancel, telling you about any reduction in what the subscription includes, and
+      confirming when it ends. We may also use it to answer you if you write to us about your
+      subscription. We also use it to check whether a free trial has already been used with it
+      (Duskfold’s 7-day free trial is available once per verified email address and once per
+      eligible Apple account).
     </li>
     <li>
       <strong>What it is not for:</strong> it is not a sign-in, we never send marketing or
@@ -112,6 +125,13 @@
       the notices above. You can change the address in Membership.
     </li>
   </ul>
+
+  <h3>Bank details for a refund</h3>
+  <p>
+    Refunds normally come from Apple. If Apple does not refund you and we refund you ourselves, we
+    ask you, by email to your subscription address, for the account holder’s name, sort code and
+    account number. We never ask for card details. We use them only to pay that refund.
+  </p>
 
   <h3>AI processing</h3>
   <p>
@@ -140,9 +160,12 @@
     data sent through its API to train its models unless a customer chooses to share it (we don’t).
   </p>
   <p>
-    Reflections are generated automatically. Nobody at Duskfold reads what you write or what the AI
-    writes for you. If a request is flagged for possible misuse, authorised OpenAI staff may review
-    it within that 30-day period, under OpenAI’s data processing addendum.
+    Reflections are generated automatically. Our server handles your writing only while an AI step
+    is running and does not save it, so there is no stored copy for anyone at Digby House to read.
+    Access to the server and its settings is limited to the people who run Duskfold. Someone with
+    that access could in principle change how the server works, which is why changes are made only
+    through a recorded deployment process. If a request is flagged for possible misuse, authorised OpenAI staff may review it
+    within OpenAI’s 30-day period, under OpenAI’s data processing addendum.
   </p>
   <p>
     If you write about other people, such as family, friends or colleagues, what you write about
@@ -186,6 +209,17 @@
       contract with you and complying with consumer law on subscription contracts. Your
       subscription email is required to subscribe, because the law expects us to send you these
       notices.
+    </li>
+    <li>
+      <strong>To make sure the free trial is used once per email address</strong> (the coded
+      trial record): our legitimate interests in offering a free trial fairly and preventing its
+      repeated use. You can object, and we will consider your objection, but without the record we
+      cannot offer you a free trial.
+    </li>
+    <li>
+      <strong>To pay a refund directly</strong> (the bank details you send us, only if Apple does
+      not refund you): performing our contract with you and complying with consumer law; we keep
+      the record of the payment because company accounting law requires it.
     </li>
     <li>
       <strong>To keep the service secure, prevent misuse and keep AI costs within a fair-use limit</strong>
@@ -259,6 +293,16 @@
       <strong>Your subscription contract record, the records of emails sent and refunds:</strong>
       12 months after the subscription ends, to deal with questions, refunds and complaints about
       it.
+    </li>
+    <li>
+      <strong>The coded free-trial record:</strong> 24 months after the free trial started, then
+      deleted. It is kept even if you delete your data, so that the free trial cannot be used again
+      with the same address.
+    </li>
+    <li>
+      <strong>Bank details for a direct refund:</strong> we delete the email containing them once
+      the refund is paid. Our bank and accounting records of the payment are kept for 6 years, as
+      company accounting law requires.
     </li>
     <li><strong>Daily request counts:</strong> 7 days.</li>
     <li><strong>Safety-check records:</strong> until they expire, within 3 hours.</li>
