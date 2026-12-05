@@ -31,6 +31,8 @@ No independent legal approval is claimed.
 
 ## Duskfold legal pages (D-185, 3 December 2026)
 
+**D-191 (5 December 2026):** the founder's final eligibility sentence: "Duskfold’s 7-day free trial is available once per verified email address within a 24-month period, subject to Apple’s free trial eligibility rules." Still held back.
+
 **D-190 (5 December 2026):** version `2026-12-d190`, still held back: the free trial is once per verified email address **in any 24 months** (matching the 24-month retention of the trial record); the Privacy Policy states the 24-month deletion of unused anonymous accounts and its exclusions.
 
 **D-189 (5 December 2026):** amended to version `2026-12-d189`, still held back and unapproved: one free trial per verified email address and per eligible Apple account (founder wording) in the Terms and support page; one 24-hour cancellation rule; cancellation received by Digby House kept apart from Apple's confirmation; direct refunds do not cancel Apple's billing, and Apple may refund independently; reductions of the allowance are emailed; Privacy Policy: storage kept apart from transmission for AI, staff access described accurately instead of "we can't read it", the coded trial record (24 months, legitimate interests) and bank details for a direct refund.
