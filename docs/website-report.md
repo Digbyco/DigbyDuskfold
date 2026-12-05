@@ -31,6 +31,8 @@ No independent legal approval is claimed.
 
 ## Duskfold legal pages (D-185, 3 December 2026)
 
+**D-190 (5 December 2026):** version `2026-12-d190`, still held back: the free trial is once per verified email address **in any 24 months** (matching the 24-month retention of the trial record); the Privacy Policy states the 24-month deletion of unused anonymous accounts and its exclusions.
+
 **D-189 (5 December 2026):** amended to version `2026-12-d189`, still held back and unapproved: one free trial per verified email address and per eligible Apple account (founder wording) in the Terms and support page; one 24-hour cancellation rule; cancellation received by Digby House kept apart from Apple's confirmation; direct refunds do not cancel Apple's billing, and Apple may refund independently; reductions of the allowance are emailed; Privacy Policy: storage kept apart from transmission for AI, staff access described accurately instead of "we can't read it", the coded trial record (24 months, legitimate interests) and bank details for a direct refund.
 
 **D-188 (4 December 2026):** amended to version `2026-12-d188` and still held back: Terms §6 (minimum payment, cancelling by email, cooling-off, refunds with Apple first and a Digby House backstop, the subscription email); Privacy Policy (the subscription email, contract records, Postmark, retention, OpenAI abuse review, writing about other people); support page (UK-wide urgent help, refunds and cooling-off, the subscription email). **Publication order (D-188 A22):** approve, then publish with the coming-soon notice kept before external TestFlight testing and App Store submission, check every URL, submit, and remove the notice when Duskfold is available.
